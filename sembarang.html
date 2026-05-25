@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Muh.Zikri Awan</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to right, #1e3c72, #2a5298);
+            color: white;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px;
+            margin-top: 30px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .header {
+            text-align: center;
+        }
+
+        .header img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid white;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 38px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            margin-bottom: 15px;
+            color: #ffd700;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        .biodata {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .box {
+            background: rgba(255,255,255,0.1);
+            padding: 15px;
+            border-radius: 15px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 16px;
+        }
+
+        @media(max-width: 700px) {
+            .biodata {
+                grid-template-columns: 1fr;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="card header">
+            <img src="zikri.jpg" alt="Foto Muh.Zikri Awan">
+
+            <h1>Muh.Zikri Awan</h1>
+            <p>Siswa TKJ | Pelajar SMK | Teknologi & Jaringan</p>
+        </div>
+
+        <div class="card">
+            <h2>Tentang Saya</h2>
+            <p>
+                Halo, saya Muh.Zikri Awan dari kelas X TKJ 2.
+                Saya adalah seorang pelajar yang tertarik pada dunia teknologi,
+                komputer, jaringan, dan pemrograman. Saya suka mempelajari hal-hal
+                baru tentang teknologi dan ingin menjadi orang sukses di bidang IT.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Biodata Lengkap</h2>
+
+            <div class="biodata">
+                <div class="box">
+                    <p><b>Nama:</b> Muh.Zikri Awan</p>
+                </div>
+
+                <div class="box">
+                    <p><b>Kelas:</b> X TKJ 2</p>
+                </div>
+
+                <div class="box">
+                    <p><b>Alamat:</b> Bontoduri 6 Lorong 10</p>
+                </div>
+
+                <div class="box">
+                    <p><b>Tempat, Tanggal Lahir:</b> Makassar, 24 Juli 2009</p>
+                </div>
+
+                <div class="box">
+                    <p><b>Umur:</b> 17 Tahun</p>
+                </div>
+
+                <div class="box">
+                    <p><b>Jurusan:</b> Teknik Komputer dan Jaringan</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Keahlian</h2>
+            <p>✔ Dasar Pemrograman HTML</p>
+            <p>✔ Dasar Jaringan Komputer</p>
+            <p>✔ Microsoft Office</p>
+            <p>✔ Editing Dasar</p>
+        </div>
+
+        <div class="card">
+            <h2>Cita-Cita</h2>
+            <p>
+                Saya ingin menjadi seseorang yang sukses di bidang teknologi
+                dan dapat membanggakan kedua orang tua saya.
+            </p>
+        </div>
+
+        <div class="footer">
+            <p>© 2026 Portofolio Muh.Zikri Awan</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
